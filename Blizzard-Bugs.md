@@ -1,5 +1,6 @@
 `curl 'https://eu.api.blizzard.com/wow/guild/rexxar/XXX?fields=members&namespace=profile-eu&locale=en_GB&access_token=ZZZ'`
 =>
+`
             "character": {
                 "achievementPoints": 10205,
                 "battlegroup": "Reckoning / Abrechnung",
@@ -22,3 +23,4 @@
                 },
                 "thumbnail": "alleria/229/134231781-avatar.jpg"
             },
+`
