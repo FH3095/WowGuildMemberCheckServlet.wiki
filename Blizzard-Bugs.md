@@ -1,6 +1,6 @@
 `curl 'https://eu.api.blizzard.com/wow/guild/rexxar/XXX?fields=members&namespace=profile-eu&locale=en_GB&access_token=ZZZ'`
-=>
 
+=>
 
             "character": {
                 "achievementPoints": 10205,
