@@ -24,3 +24,5 @@
                 },
                 "thumbnail": "alleria/229/134231781-avatar.jpg"
             },
+
+(Result is actually correct, character guild data is outdated)
