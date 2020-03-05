@@ -11,7 +11,7 @@
                 "guildRealm": "Alleria",
                 "lastModified": 0,
                 "level": 120,
-                "name": "Vajaris",
+                "name": "AAA",
                 "race": 4,
                 "realm": "Alleria",
                 "spec": {
