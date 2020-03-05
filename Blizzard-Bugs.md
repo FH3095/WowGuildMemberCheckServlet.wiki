@@ -1,4 +1,4 @@
-`curl 'https://eu.api.blizzard.com/wow/guild/rexxar/XXX?fields=members&namespace=profile-eu&locale=en_GB&access_token=ZZZ'`
+`curl 'https://eu.api.blizzard.com/wow/guild/rexxar/XXX?fields=members&namespace=profile-eu&locale=en_GB&access_token=CCC'`
 
 =>
 
@@ -22,7 +22,7 @@
                     "order": 0,
                     "role": "DPS"
                 },
-                "thumbnail": "alleria/229/134231781-avatar.jpg"
+                "thumbnail": "alleria/229/BBB-avatar.jpg"
             },
 
 (Result is actually correct, character guild data is outdated)
