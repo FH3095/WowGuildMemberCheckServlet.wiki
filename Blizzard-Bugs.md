@@ -25,4 +25,4 @@
                 "thumbnail": "alleria/229/BBB-avatar.jpg"
             },
 
-(Result is actually correct, character guild data is outdated)
+(Result is actually correct, character-fields "guild" and "guildRealm" are outdated)
