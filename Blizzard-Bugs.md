@@ -1,4 +1,4 @@
-`curl 'https://eu.api.blizzard.com/wow/guild/rexxar/XXX?fields=members&namespace=profile-eu&locale=en_GB&access_token=CCC'`
+`curl 'https://eu.api.blizzard.com/wow/guild/rexxar/**XXX**?fields=members&namespace=profile-eu&locale=en_GB&access_token=CCC'`
 
 =>
 
@@ -7,7 +7,7 @@
                 "battlegroup": "Reckoning / Abrechnung",
                 "class": 11,
                 "gender": 1,
-                "guild": "YYY",
+                "guild": "**YYY**",
                 "guildRealm": "Alleria",
                 "lastModified": 0,
                 "level": 120,
